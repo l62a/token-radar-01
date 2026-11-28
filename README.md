@@ -1,3 +1,7 @@
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/l62a/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/l62a/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 # Launch Radar — token-radar-01
 
 Pre-token protocols ranked by implied token-launch value, built from the
@@ -139,8 +143,11 @@ The same numbers are shown in the dashboard's model section.
 
 - [ ] Create a **new public GitHub repo** (created after 2026-11-14
   10:00 UTC), MIT license, push this tree with `main.ts` at the root.
-- [ ] Add the make.fun badge to this README and link make.fun in the
-  repo's GitHub About section (both are scored checks).
+- [x] Add the make.fun badge to this README and link make.fun in the
+  repo's GitHub About section (both are scored checks). Badge added
+  2026-11-28 (three live badges above). About (website + topic
+  `makefun`) must be set in GitHub repo Settings / About before submit —
+  see SPEC.md; agent does not change account settings.
 - [ ] Build the transcripts bundle for this build session
   (`node cli/makefun.mjs bundle`) and submit with the kit CLI
   (`check`, then `submit`) from your own make.fun account.
