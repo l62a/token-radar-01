@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div>
+      <p class="eyebrow">Token launch radar</p>
+      <h1>Launch Radar</h1>
+      <p class="lede">Every protocol on record with no token, ranked by the value a token launch could imply. The watchlist is the floor, not the ceiling.</p>
+    </div>
+    <dl class="kpis" id="kpis"></dl>
+  </div>
+</header>
+<main class="wrap">
+  <section class="toolbar" aria-label="Board controls">
+    <label>Search <input id="q" type="search" placeholder="Name, slug, chain" autocomplete="off"></label>
+    <label>Category <select id="cat"><option value="all">All categories</option></select></label>
+    <label>Chain <select id="chain"><option value="all">All chains</option></select></label>
+    <label>Sort by <select id="sort">
+      <option value="implied">Implied value</option>
+      <option value="fitted">Fitted value</option>
+      <option value="prob">Issue probability</option>
+      <option value="tvl">TVL</option>
+      <option value="growth">7-day growth</option>
+      <option value="age">Age</option>
+      <option value="name">Name</option>
+    </select></label>
+    <div class="tabs" role="tablist" aria-label="Token status">
+      <button type="button" id="tab-pre" role="tab" aria-selected="true">Pre-token board</button>
+      <button type="button" id="tab-live" role="tab" aria-selected="false">Live tokens</button>
+    </div>
+    <p class="count" id="count"></p>
+  </section>
+  <div id="board"></div>
+  <section class="panel model" id="model"></section>
+  <section class="panel notes" id="notes"></section>
+</main>
+<aside class="drawer" id="drawer" aria-label="Protocol detail" hidden></aside>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
